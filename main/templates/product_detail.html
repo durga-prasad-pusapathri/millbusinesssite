@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+{% block title %}{{ product_name }} - Product Details{% endblock %}
+{% block content %}
+<div class="container py-5" style="background-color: rgba(255,255,255,0.96); border-radius: 1rem; max-width: 600px;">
+    <h2 class="mb-3 headline text-center">{{ product_name }}</h2>
+    <div class="mb-4 text-center">
+        <img src="{{ image }}" alt="{{ product_name }}" class="img-fluid rounded shadow" style="max-height:250px;">
+    </div>
+    
+    <p class="lead text-center mb-3"><b>Description:</b> {{ desc }}</p>
+    <p class="text-center mb-2">
+        <b>Price:</b>
+        <span class="text-success" style="font-size:1.3rem;">{{ price }}</span>
+    </p>
+    
+    {% if price %}
+    <p class="text-muted text-center" style="font-size:1rem;">
+        {% if 'kg' in price %}
+            (Measured per kg)
+        {% elif 'liter' in price %}
+            (Measured per liter)
+        {% else %}
+            (Unit details available on request)
+        {% endif %}
+    </p>
+    <div class="text-center mt-4">
+    <a href="mailto:sridurgamills@gmail.com?subject=Order%20Query%20for%20{{ product_name }}" class="btn btn-success">
+        Order Now
+    </a>
+</div>
+<div class="text-center mt-3">
+    <a href="https://wa.me/919640233533?text=I want to order {{ product_name }}." class="btn btn-success" target="_blank">
+    Order on WhatsApp
+</a>
+</div>
+
+    {% endif %}
+    <div class="text-center">
+        <a href="{% url 'products' %}" class="btn btn-secondary mt-4">Back to Products</a>
+    </div>
+</div>
+{% endblock %}

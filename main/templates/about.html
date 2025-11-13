@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block title %}About - SRI DURGA MILL{% endblock %}
+{% block content %}
+<div class="container py-5" style="max-width:650px; background:#FFF; border-radius:.75rem;">
+    <h2 class="mb-3 text-center">About SRI DURGA MILL</h2>
+    <p class="lead mb-4 text-center">
+        SRI DURGA MILL's has served our region for years, supplying top-quality flours, edible oils, pulses, grains, and spices to families and businesses in Telangana and beyond.
+    </p>
+    <ul>
+        <li><b>Quality-First:</b> We use the freshest local ingredients and highest standards in our production process.</li>
+        <li><b>Trusted by Many:</b> Our products are loved by homes, retailers, and food businesses across the district.</li>
+        <li><b>Wide Range:</b> From wheat and millet flours to fine oils and exotic spices, we have something for every kitchen need.</li>
+    </ul>
+    <div class="text-center mt-4">
+        <a href="{% url 'contact' %}" class="btn btn-outline-primary">Contact Us</a>
+    </div>
+</div>
+{% endblock %}

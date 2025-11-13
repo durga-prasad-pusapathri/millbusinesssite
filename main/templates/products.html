@@ -1,0 +1,172 @@
+{% extends "base.html" %}
+{% block title %}Products - SRI DURGA MILL{% endblock %}
+{% block content %}
+<div class="container py-5" style="background-color: rgba(255,255,255,0.93); border-radius: 1rem;">
+    <h2 class="mb-5 text-center headline" style="font-size:2.2rem;">Our Products</h2>
+    <div class="accordion" id="productsAccordion">
+        
+        <!-- Flours -->
+        <div class="accordion-item">
+            <h2 class="accordion-header" id="flours-heading">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#flours-content" aria-expanded="true" aria-controls="flours-content">
+                    🫓 Flours
+                </button>
+            </h2>
+            <div id="flours-content" class="accordion-collapse collapse show" aria-labelledby="flours-heading" data-bs-parent="#productsAccordion">
+                <div class="accordion-body">
+                    <ul>
+                        <li><a href="{% url 'product_detail' 'wheat-flour' %}">Wheat Flour (Atta)</a></li>
+                        <li><a href="{% url 'product_detail' 'maida' %}">Maida (Refined Wheat Flour)</a></li>
+                        <li><a href="{% url 'product_detail' 'rice-flour' %}">Rice Flour</a></li>
+                        <li><a href="{% url 'product_detail' 'besan' %}">Besan (Gram Flour)</a></li>
+                        <li><a href="{% url 'product_detail' 'ragi-flour' %}">Ragi Flour (Finger Millet Flour)</a></li>
+                        <li><a href="{% url 'product_detail' 'jowar-flour' %}">Jowar Flour (Sorghum Flour)</a></li>
+                        <li><a href="{% url 'product_detail' 'bajra-flour' %}">Bajra Flour (Pearl Millet Flour)</a></li>
+                        <li><a href="{% url 'product_detail' 'corn-flour' %}">Corn Flour / Makka Atta</a></li>
+                        <li><a href="{% url 'product_detail' 'multigrain-flour' %}">Multigrain Flour</a></li>
+                        <li><a href="{% url 'product_detail' 'maize-flour' %}">Maize Flour</a></li>
+                        <li><a href="{% url 'product_detail' 'tapioca-flour' %}">Tapioca Flour</a></li>
+                        <li><a href="{% url 'product_detail' 'barley-flour' %}">Barley Flour</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <!-- Oils -->
+        <div class="accordion-item">
+            <h2 class="accordion-header" id="oils-heading">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#oils-content" aria-expanded="false" aria-controls="oils-content">
+                    🛢️ Oils
+                </button>
+            </h2>
+            <div id="oils-content" class="accordion-collapse collapse" aria-labelledby="oils-heading" data-bs-parent="#productsAccordion">
+                <div class="accordion-body">
+                    <ul>
+                        <li><a href="{% url 'product_detail' 'sunflower-oil' %}">Sunflower Oil</a></li>
+                        <li><a href="{% url 'product_detail' 'groundnut-oil' %}">Groundnut (Peanut) Oil</a></li>
+                        <li><a href="{% url 'product_detail' 'mustard-oil' %}">Mustard Oil</a></li>
+                        <li><a href="{% url 'product_detail' 'coconut-oil' %}">Coconut Oil</a></li>
+                        <li><a href="{% url 'product_detail' 'sesame-oil' %}">Sesame (Gingelly) Oil</a></li>
+                        <li><a href="{% url 'product_detail' 'rice-bran-oil' %}">Rice Bran Oil</a></li>
+                        <li><a href="{% url 'product_detail' 'soybean-oil' %}">Soybean Oil</a></li>
+                        <li><a href="{% url 'product_detail' 'olive-oil' %}">Olive Oil</a></li>
+                        <li><a href="{% url 'product_detail' 'palm-oil' %}">Palm Oil</a></li>
+                        <li><a href="{% url 'product_detail' 'castor-oil' %}">Castor Oil (not edible)</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <!-- Grains & Pulses -->
+        <div class="accordion-item">
+            <h2 class="accordion-header" id="grains-heading">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#grains-content" aria-expanded="false" aria-controls="grains-content">
+                    🌾 Grains & Pulses
+                </button>
+            </h2>
+            <div id="grains-content" class="accordion-collapse collapse" aria-labelledby="grains-heading" data-bs-parent="#productsAccordion">
+                <div class="accordion-body">
+                    <b>Grains:</b>
+                    <ul>
+                        <li><a href="{% url 'product_detail' 'rice' %}">Rice</a></li>
+                        <li><a href="{% url 'product_detail' 'wheat' %}">Wheat</a></li>
+                        <li><a href="{% url 'product_detail' 'oats' %}">Oats</a></li>
+                        <li><a href="{% url 'product_detail' 'barley' %}">Barley</a></li>
+                        <li><a href="{% url 'product_detail' 'millet' %}">Millet</a> (Ragi, Jowar, Bajra, Foxtail, etc.)</li>
+                        <li><a href="{% url 'product_detail' 'maize' %}">Corn / Maize</a></li>
+                        <li><a href="{% url 'product_detail' 'quinoa' %}">Quinoa</a></li>
+                    </ul>
+                    <b>Pulses (Lentils & Legumes):</b>
+                    <ul>
+                        <li><a href="{% url 'product_detail' 'toor-dal' %}">Toor Dal (Pigeon Pea)</a></li>
+                        <li><a href="{% url 'product_detail' 'chana-dal' %}">Chana Dal (Bengal Gram)</a></li>
+                        <li><a href="{% url 'product_detail' 'moong-dal' %}">Moong Dal (Green Gram)</a></li>
+                        <li><a href="{% url 'product_detail' 'urad-dal' %}">Urad Dal (Black Gram)</a></li>
+                        <li><a href="{% url 'product_detail' 'masoor-dal' %}">Masoor Dal (Red Lentil)</a></li>
+                        <li><a href="{% url 'product_detail' 'rajma' %}">Rajma (Kidney Beans)</a></li>
+                        <li><a href="{% url 'product_detail' 'kabuli-chana' %}">Kabuli Chana (White Chickpeas)</a></li>
+                        <li><a href="{% url 'product_detail' 'desi-chana' %}">Desi Chana (Brown Chickpeas)</a></li>
+                        <li><a href="{% url 'product_detail' 'green-peas' %}">Green Peas (Dry)</a></li>
+                        <li><a href="{% url 'product_detail' 'black-eyed-peas' %}">Black-Eyed Peas (Lobia)</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <!-- Spices & Powders -->
+        <div class="accordion-item">
+            <h2 class="accordion-header" id="spices-heading">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#spices-content" aria-expanded="false" aria-controls="spices-content">
+                    🌶️ Spices & Powders
+                </button>
+            </h2>
+            <div id="spices-content" class="accordion-collapse collapse" aria-labelledby="spices-heading" data-bs-parent="#productsAccordion">
+                <div class="accordion-body">
+                    <b>Whole Spices:</b>
+                    <ul>
+                        <li><a href="{% url 'product_detail' 'cumin' %}">Cumin Seeds (Jeera)</a></li>
+                        <li><a href="{% url 'product_detail' 'mustard-seeds' %}">Mustard Seeds</a></li>
+                        <li><a href="{% url 'product_detail' 'fenugreek' %}">Fenugreek Seeds</a></li>
+                        <li><a href="{% url 'product_detail' 'coriander-seeds' %}">Coriander Seeds</a></li>
+                        <li><a href="{% url 'product_detail' 'fennel' %}">Fennel Seeds</a></li>
+                        <li><a href="{% url 'product_detail' 'cloves' %}">Cloves</a></li>
+                        <li><a href="{% url 'product_detail' 'cinnamon' %}">Cinnamon</a></li>
+                        <li><a href="{% url 'product_detail' 'cardamom' %}">Cardamom</a></li>
+                        <li><a href="{% url 'product_detail' 'black-pepper' %}">Black Pepper</a></li>
+                        <li><a href="{% url 'product_detail' 'bay-leaves' %}">Bay Leaves</a></li>
+                        <li><a href="{% url 'product_detail' 'star-anise' %}">Star Anise</a></li>
+                    </ul>
+                    <b>Powders:</b>
+                    <ul>
+                        <li><a href="{% url 'product_detail' 'chilli-powder' %}">Chilli Powder 🌶️</a></li>
+                        <li><a href="{% url 'product_detail' 'turmeric-powder' %}">Turmeric Powder ✨</a></li>
+                        <li><a href="{% url 'product_detail' 'coriander-powder' %}">Coriander Powder</a></li>
+                        <li><a href="{% url 'product_detail' 'cumin-powder' %}">Cumin Powder</a></li>
+                        <li><a href="{% url 'product_detail' 'garam-masala' %}">Garam Masala</a></li>
+                        <li><a href="{% url 'product_detail' 'black-pepper-powder' %}">Black Pepper Powder</a></li>
+                        <li><a href="{% url 'product_detail' 'hing' %}">Asafoetida (Hing)</a></li>
+                        <li><a href="{% url 'product_detail' 'curry-powder' %}">Curry Powder</a></li>
+                        <li><a href="{% url 'product_detail' 'dry-ginger-powder' %}">Dry Ginger Powder</a></li>
+                        <li><a href="{% url 'product_detail' 'amchur' %}">Amchur (Dry Mango Powder)</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Important Price Disclaimer for ALL Products -->
+    <div class="alert alert-warning text-center mt-4" style="font-size:1.08rem;">
+        <b>Note:</b> Prices shown here are approximate and may vary due to market changes.<br>
+        Please <b>confirm the final price</b> before completing your order.
+    </div>
+
+    <!-- Editable product section from admin panel in improved layout (search bar fully removed) -->
+    <h3 class="mt-5 mb-3 text-center text-primary">Editable Products (from Admin Panel)</h3>
+    <div class="row">
+        {% for product in products %}
+        <div class="col-md-6 col-lg-4 mb-4">
+            <div class="card h-100 shadow-sm">
+                {% if product.image %}
+                <img src="{{ product.image }}" alt="{{ product.name }}" class="card-img-top" style="height:180px; object-fit:cover;">
+                {% endif %}
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title text-center text-dark">{{ product.name }}</h5>
+                    <p class="mb-2 text-muted" style="min-height:38px;">{{ product.description|truncatewords:15 }}</p>
+                    <p class="mb-2 text-success text-center"><b>Price:</b> ₹{{ product.price }} per {{ product.unit }}</p>
+                    <!-- Price note under each product -->
+                    <p class="text-muted text-center" style="font-size:0.98rem;">
+                        <i>Confirm final price before ordering!</i>
+                    </p>
+                    <!-- Order/contact button -->
+                    <div class="mt-auto text-center">
+                        <a href="mailto:sridurgamills@gmail.com?subject=Order%20Query%20for%20{{ product.name }}" class="btn btn-sm btn-outline-success mx-1">Order Now</a>
+                        <a href="{% url 'product_detail' product.name|slugify %}" class="btn btn-sm btn-outline-primary mx-1">Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        {% empty %}
+        <div class="col-12 text-center text-warning">
+            <p>(No products yet in admin. Add via <a href="/admin/">Django admin</a>!)</p>
+        </div>
+        {% endfor %}
+    </div>
+</div>
+{% endblock %}
